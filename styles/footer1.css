@@ -1,0 +1,48 @@
+#footer1 div div{
+    width: 696px;
+    display: flex;
+    flex-direction: column;
+}
+
+#footer1 div div h3{
+    font: var(--heading2);
+    color: var(--text-color-primary)
+}
+
+#footer1 div div p{
+    font: var(--font-paragraph);
+    color: var(--text-color-secondary);
+}
+
+#footer1 div img{
+    width: 176px;
+    height: 176px;
+}
+
+#footer1 div{
+    gap: 8px;
+}
+
+.footer1-container{
+    display: flex;
+    gap: 16px;
+    width: 696px;
+    padding-bottom: 38px;
+}
+
+#footer1 ul{
+    list-style: none;
+    border-top: solid 1px var(--stroke-color);
+    width: 696px;
+    display: flex;
+    justify-content: space-between;
+    font: var(--font-span);
+    color: var(--text-color-secondary);
+    padding-block: 12px;
+}
+
+#footer1 ul li:nth-child(2){
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}

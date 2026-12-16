@@ -23,7 +23,9 @@ section{
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 16px;
+    padding-bottom: 80px;
 }
+
 #section-header{
     border-top: 1px solid var(--stroke-color);
     margin: 32px;
