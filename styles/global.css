@@ -18,3 +18,11 @@
     --font-span: 600 14px/145% var(--font-family)
     --font-paragraph: 400 14px/160% var(--font-family)
 }
+
+body{
+    background-color: var(--bg-color);
+}
+
+.container{
+    padding-inline: 32px;
+}
