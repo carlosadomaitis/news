@@ -1,0 +1,44 @@
+.footer2-container{
+    display: flex;
+    gap: 15px;
+    padding-bottom: 32px;
+}
+
+.footer2-container img{
+    width: 72px;
+    height: 72px;
+}
+
+.footer2-container div {
+    display: flex;
+    flex-direction: column;
+    font: var(--heading3);
+    color: var(--text-color-primary);
+    gap: 8px;
+    
+}
+
+#ad{
+    padding-bottom: 32px;   
+}
+
+#ad img{
+    width: 488px;
+    height: 280px;
+}
+
+#footer2 ul{
+    list-style-type: none;
+    display: flex;
+    justify-content: space-between;
+    font: var(--font-span);
+    color: var(--text-color-secondary);
+    border-top: solid 1px var(--stroke-color);
+    padding-block: 12px 24px;
+}
+
+#footer2 ul li:nth-child(2){
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
