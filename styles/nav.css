@@ -1,4 +1,4 @@
-ul{
+nav ul{
     display: flex;
     justify-content: space-between;
     list-style: none;
@@ -6,7 +6,7 @@ ul{
     border-bottom: solid 1px var(--stroke-color);
 }
 
-ul li{
+nav ul li{
     font: var(--font-span);
     color: var(--text-color-secondary);
 }

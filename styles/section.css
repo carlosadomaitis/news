@@ -1,0 +1,42 @@
+section div img{
+    width: auto;
+    height: 160px;
+}
+
+section div p{
+    font: var(--heading2);
+    color: var(--text-color-primary);
+}
+section div{
+    display: flex;
+    position: relative;
+    flex-direction: column;
+}
+
+section div span{
+    position: absolute;
+    top: 16px;
+    left: 16px;
+}
+
+section{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+}
+#section-header{
+    border-top: 1px solid var(--stroke-color);
+    margin: 32px;
+    list-style: none;
+    font: var(--font-span);
+    color: var(--text-color-secondary);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 15px;
+}
+
+#section-header li{
+    display: flex;
+    gap: 3px;
+}

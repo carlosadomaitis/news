@@ -24,9 +24,6 @@ body{
     background-color: var(--bg-color);
 }
 
-span{
-    width: fit-content;
-}
 
 .container{
     padding-inline: 32px;
