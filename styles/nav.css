@@ -1,0 +1,12 @@
+ul{
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    padding-block: 14px;
+    border-bottom: solid 1px var(--stroke-color);
+}
+
+ul li{
+    font: var(--font-span);
+    color: var(--text-color-secondary);
+}
