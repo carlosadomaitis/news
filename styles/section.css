@@ -42,3 +42,7 @@ section{
     display: flex;
     gap: 3px;
 }
+
+section div p{
+    margin-top: 8px;
+}
