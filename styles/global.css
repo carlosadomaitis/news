@@ -17,12 +17,27 @@
     --heading3: 800 14px/140% var(--font-family);
     --font-span: 600 14px/145% var(--font-family);
     --font-paragraph: 400 14px/160% var(--font-family);
+    --font-badge: 500 10px/12px var(--font-family);
 }
 
 body{
     background-color: var(--bg-color);
 }
 
+span{
+    width: fit-content;
+}
+
 .container{
     padding-inline: 32px;
+}
+
+.badge{
+    font: var(--font-badge);
+    color: var(--text-color-primary);
+    border-radius: 4px;
+    padding: 4px 8px;
+    text-transform: uppercase;
+    background-color: var(--brand-color-dark);
+    width: fit-content;
 }
