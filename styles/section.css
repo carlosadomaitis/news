@@ -26,22 +26,6 @@ section{
     padding-bottom: 80px;
 }
 
-#section-header{
-    border-top: 1px solid var(--stroke-color);
-    margin: 32px;
-    list-style: none;
-    font: var(--font-span);
-    color: var(--text-color-secondary);
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding-top: 15px;
-}
-
-#section-header li{
-    display: flex;
-    gap: 3px;
-}
 
 section div p{
     margin-top: 8px;

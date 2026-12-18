@@ -44,3 +44,28 @@ body{
     display: flex;
     justify-content: space-between;
 }
+
+.section-nav li{
+    & a{
+        text-decoration: none; 
+        color: var(--text-color-secondary);
+        
+    }
+    & span{
+        display: inline-block;
+        width: 13px;
+        height: 11px;
+        background: url(/assets/icons/ArrowRightWhite.svg);
+                   
+        }
+    }
+
+
+.section-nav:hover{
+    & a{
+        color: var(--brand-color-light);
+    }
+    & span{
+        background-image: url(/assets/icons/ArrowRightBlue.svg);
+            }
+}
