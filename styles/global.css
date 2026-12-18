@@ -45,7 +45,21 @@ body{
     justify-content: space-between;
 }
 
+.section-nav{
+    border-top: solid 1px var(--stroke-color);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    list-style: none;
+    font: var(--font-span);
+    color: var(--text-color-secondary);
+    gap: 4px;
+    
+    padding-block: 16px;
+}
+
 .section-nav li{
+    gap: 4px;
     & a{
         text-decoration: none; 
         color: var(--text-color-secondary);
@@ -61,11 +75,10 @@ body{
     }
 
 
-.section-nav:hover{
-    & a{
-        color: var(--brand-color-light);
-    }
-    & span{
-        background-image: url(/assets/icons/ArrowRightBlue.svg);
-            }
+.section-nav li:nth-child(2):hover a{
+    color: var(--brand-color-light);
+}
+
+.section-nav li:nth-child(2):hover span {
+    background-image: url("/assets/icons/ArrowRightBlue.svg");
 }

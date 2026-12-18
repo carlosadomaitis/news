@@ -30,3 +30,7 @@ section{
 section div p{
     margin-top: 8px;
 }
+
+#fix{
+    margin: 32px;
+}
